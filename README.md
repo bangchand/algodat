@@ -26,6 +26,7 @@ Use the **tab bar** at the top of any page to switch directly between documentat
 | **OOP Basics** | `algodat.oop` | `Person`, `Student` | — | `algodat.oop.Student` |
 | **Demo Suite** | `algodat.demo` | `AllDemos` + 6 per-topic demos | — | `algodat.demo.AllDemos` |
 | **Technical Report** | — | Architecture, complexity matrix, testing & evaluation | [TECHNICAL_REPORT.md](docs/TECHNICAL_REPORT.md) | — |
+| **MIMSE 2026 Brief Note** | — | Morning keynote sessions report & attendance screenshot | [MIMSE_2026_Report.docx](docs/MIMSE_2026_Report.docx) | — |
 
 ---
 
@@ -42,7 +43,8 @@ Algodat/
 │   ├── QUEUE.md
 │   ├── TREE.md
 │   ├── GRAPH.md
-│   └── TECHNICAL_REPORT.md
+│   ├── TECHNICAL_REPORT.md
+│   └── MIMSE_2026_Report.docx
 └── src/
     └── algodat/
         ├── linkedlist/
