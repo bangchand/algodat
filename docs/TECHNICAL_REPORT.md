@@ -1,5 +1,5 @@
-| [Overview](../README.md) | [Linked Lists](LINKED_LIST.md) | [Sorting](SORTING.md) | [Stack](STACK.md) | [Queue](QUEUE.md) | [Tree](TREE.md) | [Graph](GRAPH.md) | **[ Report ]** |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [Overview](../README.md) | [Linked Lists](LINKED_LIST.md) | [Sorting](SORTING.md) | [Stack](STACK.md) | [Queue](QUEUE.md) | [Tree](TREE.md) | [Graph](GRAPH.md) | **[ Report ]** | [MIMSE 2026](MIMSE_2026.md) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 # Technical Report & Architecture
 
@@ -110,4 +110,4 @@ java -cp out/algodat.jar algodat.demo.AllDemos
 
 ---
 
-[&larr; Prev: Graph](GRAPH.md) | [Home](../README.md) | Report
+[&larr; Prev: Graph](GRAPH.md) | [Home](../README.md) | [Next: MIMSE 2026 &rarr;](MIMSE_2026.md)

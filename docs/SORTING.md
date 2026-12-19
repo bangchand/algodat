@@ -1,5 +1,5 @@
-| [Overview](../README.md) | [Linked Lists](LINKED_LIST.md) | **[ Sorting ]** | [Stack](STACK.md) | [Queue](QUEUE.md) | [Tree](TREE.md) | [Graph](GRAPH.md) | [Report](TECHNICAL_REPORT.md) |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| [Overview](../README.md) | [Linked Lists](LINKED_LIST.md) | **[ Sorting ]** | [Stack](STACK.md) | [Queue](QUEUE.md) | [Tree](TREE.md) | [Graph](GRAPH.md) | [Report](TECHNICAL_REPORT.md) | [MIMSE 2026](MIMSE_2026.md) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 # Sorting Algorithms (`algodat.sorting`)
 

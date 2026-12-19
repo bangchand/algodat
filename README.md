@@ -1,5 +1,5 @@
-| **[ Overview ]** | [Linked Lists](docs/LINKED_LIST.md) | [Sorting](docs/SORTING.md) | [Stack](docs/STACK.md) | [Queue](docs/QUEUE.md) | [Tree](docs/TREE.md) | [Graph](docs/GRAPH.md) | [Report](docs/TECHNICAL_REPORT.md) |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **[ Overview ]** | [Linked Lists](docs/LINKED_LIST.md) | [Sorting](docs/SORTING.md) | [Stack](docs/STACK.md) | [Queue](docs/QUEUE.md) | [Tree](docs/TREE.md) | [Graph](docs/GRAPH.md) | [Report](docs/TECHNICAL_REPORT.md) | [MIMSE 2026](docs/MIMSE_2026.md) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 # Algodat — Java Algorithms & Data Structures Library
 
@@ -26,7 +26,7 @@ Use the **tab bar** at the top of any page to switch directly between documentat
 | **OOP Basics** | `algodat.oop` | `Person`, `Student` | — | `algodat.oop.Student` |
 | **Demo Suite** | `algodat.demo` | `AllDemos` + 6 per-topic demos | — | `algodat.demo.AllDemos` |
 | **Technical Report** | — | Architecture, complexity matrix, testing & evaluation | [TECHNICAL_REPORT.md](docs/TECHNICAL_REPORT.md) | — |
-| **MIMSE 2026 Brief Note** | — | Morning keynote sessions report & attendance screenshot | [MIMSE_2026_Report.docx](docs/MIMSE_2026_Report.docx) | — |
+| **MIMSE 2026 Brief Note** | — | Morning keynote sessions report & attendance screenshot | [MIMSE_2026.md](docs/MIMSE_2026.md) · [PDF](docs/MIMSE_2026_Report.pdf) · [DOCX](docs/MIMSE_2026_Report.docx) | — |
 
 ---
 
@@ -44,7 +44,11 @@ Algodat/
 │   ├── TREE.md
 │   ├── GRAPH.md
 │   ├── TECHNICAL_REPORT.md
-│   └── MIMSE_2026_Report.docx
+│   ├── MIMSE_2026.md
+│   ├── MIMSE_2026_Report.pdf
+│   ├── MIMSE_2026_Report.docx
+│   └── assets/
+│       └── mimse-2026-attendance.png
 └── src/
     └── algodat/
         ├── linkedlist/
